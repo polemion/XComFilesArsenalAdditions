@@ -768,8 +768,8 @@ ufopaedia:
     section: STR_NOT_AVAILABLE
   - id: STR_LASER_RIFLE_MIB_WV_CLIP
     type_id: 4
-    requires:
-      - STR_PHOTONIC_WAVELENGHT_MODULATION
+    #requires:
+    #  - STR_PHOTONIC_WAVELENGHT_MODULATION
     section: STR_NOT_AVAILABLE
   - id: STR_MILKOR_MGL_CLIP_TEARGAS
     type_id: 4
@@ -1234,7 +1234,7 @@ ufopaedia:
 #  - id: STR_M203_SMOKE_CLIP
 #    type_id: 4
 #   section: STR_WEAPONS_AND_EQUIPMENT
-#    text: STR_M203_SMOKE_CLIP_UFOPEDIA #check if this needs to show up or not 
+#    text: STR_M203_SMOKE_CLIP_UFOPEDIA #check if this needs to show up or not
 #    requires:
 #      - STR_M16GL
 #    listOrder: 21234
@@ -1271,7 +1271,7 @@ ufopaedia:
     text: STR_FG42_UFOPEDIA
     listOrder: 21132
     requires:
-      - STR_FG42    
+      - STR_FG42
   - id: STR_FG42_BIPOD
     type_id: 4
     section: STR_WEAPONS_AND_EQUIPMENT
@@ -1440,11 +1440,6 @@ ufopaedia:
     text: STR_ALLOY_FLARE_PISTOL_UFOPEDIA
     requires:
       - STR_ALLOY_FLARE_PISTOL
-    pages:
-      - title: STR_ALLOY_FLARE_PISTOL
-        text: STR_ALLOY_FLARE_PISTOL_UFOPEDIA
-      - title: STR_ALLOY_FLARE_PISTOL_CONT
-        text: STR_ALLOY_FLARE_PISTOL_UFOPEDIA
     listOrder: 34471
   - id: STR_ALLOY_ASSAULT_PISTOL
     type_id: 4
@@ -1486,18 +1481,20 @@ ufopaedia:
     listOrder: 200305
   - id: STR_LASER_CANNON_MIB
     type_id: 4
-    section: STR_WEAPONS_AND_EQUIPMENT
+    #section: STR_WEAPONS_AND_EQUIPMENT
+    section: STR_NOT_AVAILABLE
     text: STR_LASER_CANNON_MIB_UFOPEDIA
     listOrder: 30081
-    requires:
-      - STR_LASER_CANNON_MIB
+    #requires:
+    #  - STR_LASER_CANNON_MIB
   - id: STR_LASER_MACHINE_PISTOL_MIB
     type_id: 4
-    section: STR_WEAPONS_AND_EQUIPMENT
+    #section: STR_WEAPONS_AND_EQUIPMENT
+    section: STR_NOT_AVAILABLE
     text: STR_LASER_MACHINE_PISTOL_MIB_UFOPEDIA
     listOrder: 20501
-    requires:
-      - STR_LASER_MACHINE_PISTOL_MIB
+    #requires:
+    #  - STR_LASER_MACHINE_PISTOL_MIB
   - id: STR_LASER_CANNON_MIB_CLIP
     type_id: 4
     section: STR_NOT_AVAILABLE
@@ -1506,24 +1503,24 @@ ufopaedia:
     section: STR_NOT_AVAILABLE
   - id: STR_LASER_MACHINE_PISTOL_MIB_WV_CLIP
     type_id: 4
-    requires:
-      - STR_PHOTONIC_WAVELENGHT_MODULATION
+    #requires:
+    #  - STR_PHOTONIC_WAVELENGHT_MODULATION
     section: STR_NOT_AVAILABLE
   - id: STR_LASER_CANNON_MIB_WV_CLIP
     type_id: 4
-    requires:
-      - STR_PHOTONIC_WAVELENGHT_MODULATION
+    #requires:
+    #  - STR_PHOTONIC_WAVELENGHT_MODULATION
     section: STR_NOT_AVAILABLE
 
   - id: STR_LASER_PISTOL_MIB_WV_CLIP
     type_id: 4
-    requires:
-      - STR_PHOTONIC_WAVELENGHT_MODULATION
+    #requires:
+    #  - STR_PHOTONIC_WAVELENGHT_MODULATION
     section: STR_NOT_AVAILABLE
   - id: STR_HEAVY_LASER_MIB_WV_CLIP
     type_id: 4
-    requires:
-      - STR_PHOTONIC_WAVELENGHT_MODULATION
+    #requires:
+    #  - STR_PHOTONIC_WAVELENGHT_MODULATION
     section: STR_NOT_AVAILABLE
   - id: STR_LWP_CANNON
     type_id: 4
@@ -1807,7 +1804,7 @@ ufopaedia:
     text: STR_AA12_UFOPEDIA
     requires:
       - STR_AA12
-    listOrder: ???
+#    listOrder: ???
   - id: STR_AA12_SHELLS
     type_id: 4
     section: STR_NOT_AVAILABLE
@@ -2069,14 +2066,14 @@ ufopaedia:
     section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_PROXIMITY_TRACITE_FLARE_UFOPEDIA
     requires:
-      - STR_PROXIMITY_TRACITE_FLARE
+      - STR_SHARE_TRACITE_TECH
     listOrder: 46281
   - id: STR_PROXIMITY_ELERIUM_FLARE
     type_id: 4
     section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_PROXIMITY_ELERIUM_FLARE_UFOPEDIA
     requires:
-      - STR_PROXIMITY_ELERIUM_FLARE
+      - STR_PROXIMITY_FLARE
     listOrder: 46281
   - id: STR_REVOLVER_AA_DRUM
     type_id: 4
@@ -2121,7 +2118,7 @@ ufopaedia:
     section: STR_NOT_AVAILABLE
   - id: STR_AUTO9_AA_BIG_CLIP
     requires:
-      - STR_AUTO9_AA_CLIP_MANUFACTURING    
+      - STR_AUTO9_AA_CLIP_MANUFACTURING
     type_id: 4
     section: STR_NOT_AVAILABLE
   - id: STR_MORTAR
@@ -2419,12 +2416,12 @@ ufopaedia:
   - id: STR_HWP_CANNON_CANISTER_SHELLS
     type_id: 4
     section: STR_NOT_AVAILABLE
-    requires: 
+    requires:
       - STR_HWP_CANNON_CANISTER_SHELLS
   - id: STR_HWP_CANNON_AP_SHELLS
     type_id: 4
     section: STR_NOT_AVAILABLE
-    requires: 
+    requires:
       - STR_HWP_CANNON_SHELLS
   - id: STR_CAWS_CLIP_DRAGONBREATH
     type_id: 4
@@ -2443,7 +2440,7 @@ ufopaedia:
     text: STR_SUPERCAPACITORS_UFOPEDIA
     text_width: 315
     requires:
-      - SUPERCAPACITORS
+      - STR_SUPERCAPACITORS
     listOrder: 200302
   - id: STR_CYBER_TASER
     type_id: 4
@@ -2494,7 +2491,7 @@ ufopaedia:
     text: STR_RIOT_VEHICLES_UFOPEDIA
     text_width: 315
     requires:
-      - RIOT_VEHICLES
+      - STR_RIOT_VEHICLES
     listOrder: 200305
   - id: STR_VEHICLE_PLATING
     type_id: 7
@@ -2619,6 +2616,21 @@ ufopaedia:
     section: STR_NOT_AVAILABLE
     requires:
       - STR_MUCKSTAR_CANNON
+  - id: STR_BLACKOPS_ARMOR_H_UC
+    type_id: 5
+    section: STR_ARMORS
+    text: STR_BLACKOPS_NIGHTVISION_UFOPEDIA
+    requires:
+      - STR_ADVANCED_NIGHTOPS
+      - STR_HYBRID_RECRUITMENT
+    listOrder: 16765
+  - id: STR_BLACKOPS_ARMOR_UC
+    type_id: 5
+    section: STR_ARMORS
+    text: STR_BLACKOPS_NIGHTVISION_UFOPEDIA
+    requires:
+      - STR_ADVANCED_NIGHTOPS
+    listOrder: 16764
   - id: STR_BLOODCLOT_GRENADE
     type_id: 4
     requires:
@@ -2692,7 +2704,7 @@ ufopaedia:
     type_id: 4
     section: STR_NOT_AVAILABLE
     requires:
-      - STR_FOUND_HQ_ALL
+      - STR_ALL_CULT_HQ
   - id: STR_MODEL_SS41_HE_BIG_CLIP
     type_id: 4
     requires:
@@ -3280,8 +3292,8 @@ ufopaedia:
       - STR_IMPACT_VEST
     section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_IMPACT_VEST_UFOPEDIA
-    listOrder: ??? #make this close to the other vests
-#BLACK LOTUS fix list orders 
+#    listOrder: ??? #make this close to the other vests
+#BLACK LOTUS fix list orders
   - id: STR_BLACK_LOTUS_KNIGHT
     type_id: 7
     section: STR_ALIEN_LIFE_FORMS
@@ -3344,7 +3356,7 @@ ufopaedia:
     requires:
       - STR_BLACK_LOTUS_ELITE_FOOTMAN_ARMOR
     listOrder: 150137
-#CHURCH OF DAGON fix list orders 
+#CHURCH OF DAGON fix list orders
   - id: STR_ACOLYTE_OF_DAGON
     type_id: 7
     section: STR_ALIEN_LIFE_FORMS
@@ -3413,35 +3425,35 @@ ufopaedia:
       - STR_IMPACT_VEST
     section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_IMPACT_VEST_UFOPEDIA
-    listOrder: ??? #make this close to the other vests
+#    listOrder: 0 #make this close to the other vests
   - id: STR_RIOT_STAB_VEST
     type_id: 4
-    requires:
-      - STR_RIOT_STAB_VEST_BUY
     section: STR_WEAPONS_AND_EQUIPMENT
+    requires:
+      - STR_RIOT_STAB_VEST
     text: STR_RIOT_STAB_VEST_UFOPEDIA
-    listOrder: ??? #make this close to the other vests
+#    listOrder: ??? #make this close to the other vests
   - id: STR_GASMASK
     type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
     requires:
       - STR_GASMASK_BUY
-    section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_GASMASK_UFOPEDIA
-    listOrder: ??? #make this close to the other vests
+#    listOrder: ??? #make this close to the other vests
   - id: STR_IMPACT_VEST_SCHEMATICS
     type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
     requires:
       - STR_IMPACT_VEST_SCHEMATICS
-    section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_IMPACT_VEST_SCHEMATICS_UFOPEDIA
-    listOrder: ???#make this close to the other vests??
+#    listOrder: ???#make this close to the other vests??
   - id: STR_HEAVY_TACTICAL_SUIT_PROTOTYPE_SCHEMATICS
     type_id: 4
+    section: STR_WEAPONS_AND_EQUIPMENT
     requires:
       - STR_HEAVY_TACTICAL_SUIT_PROTOTYPE_SCHEMATICS
-    section: STR_WEAPONS_AND_EQUIPMENT
     text: STR_HEAVY_TACTICAL_SUIT_PROTOTYPE_SCHEMATICS_UFOPEDIA
-    listOrder: ???
+#    listOrder: ???
   - id: STR_SWAT_ARMOR
     type_id: 5
     section: STR_ALIEN_LIFE_FORMS

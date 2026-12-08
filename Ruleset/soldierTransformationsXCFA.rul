@@ -22,30 +22,30 @@ soldierTransformation:
       # # strength: 35
     # soldierBonusType: STR_LOBSTROSITY_GENEMOD
     # listOrder: 111
-  - name: STR_BLOODHOUND_GENEMOD
-    requires:
-      - STR_BLOODHOUND_BIOMOD
-    requiresBaseFunc:
-      - MEDBAY
-    keepSoldierArmor: true
-    allowsDeadSoldiers: false
-    allowsLiveSoldiers: true
-    allowedSoldierTypes:
-      - STR_DOG
-    forbiddenPreviousTransformations:
-      - STR_GILLDOG_GENEMOD
-      - STR_BLOODHOUND_GENEMOD
+  # - name: STR_BLOODHOUND_GENEMOD
+   # requires:
+   #   - STR_BLOODHOUND_BIOMOD
+   # requiresBaseFunc:
+   #   - MEDBAY
+   # keepSoldierArmor: true
+   # allowsDeadSoldiers: false
+   # allowsLiveSoldiers: true
+   # allowedSoldierTypes:
+   #   - STR_DOG
+   # forbiddenPreviousTransformations:
+   #   - STR_GILLDOG_GENEMOD
+   #   - STR_BLOODHOUND_GENEMOD
       # - STR_PSIHOUND_GENEMOD
       # - STR_LOBSTROSITY_GENEMOD
-    cost: 40000
-    recoveryTime: 7
-    includeBonusesForMinStats: true
+   # cost: 40000
+   # recoveryTime: 7
+   # includeBonusesForMinStats: true
     # requiredMinStats:
       # stamina: 60
       # health: 40
       # strength: 35
-    soldierBonusType: STR_BLOODHOUND_GENEMOD
-    listOrder: 101
+   # soldierBonusType: STR_BLOODHOUND_GENEMOD
+   # listOrder: 101
   # - name: STR_PSIHOUND_GENEMOD
     # requires:
       # - STR_PSIHOUND_BIOMOD

@@ -1,117 +1,4 @@
 items:
-  - type: STR_RGO_GRENADE #GRAPHICS NOT DONE/PLAYTEST NOT DONE
-    categories: [STR_HUMAN_TECH, STR_EXPLOSIVES, STR_GRENADES, STR_CONCEALABLE, STR_SPACE, STR_LAND]
-    requiresBuy:
-      - STR_RGO_GRENADE_BUY
-    size: 0.1
-    costBuy: 750
-    costSell: 350
-    weight: 2
-    bigSprite: 19
-    floorSprite: 19
-    power: 50
-    fuseType: -2
-    damageAlter:
-      IgnoreOverKill: false
-    damageType: 3
-    costThrow:
-      energy: 6
-    costPrime:
-      time: 25 #30
-    costUnprime:
-      time: 12 #15
-    unprimeActionName: STR_UNPRIME_GRENADE
-    battleType: 4
-    blastRadius: 4
-    listOrder: 38001
-  - type: STR_RGN_GRENADE #GRAPHICS NOT DONE/PLAYTEST NOT DONE
-    categories: [STR_HUMAN_TECH, STR_EXPLOSIVES, STR_GRENADES, STR_CONCEALABLE, STR_SPACE, STR_LAND]
-    requiresBuy:
-      - STR_RGN_GRENADE_BUY
-    size: 0.1
-    costBuy: 750
-    costSell: 350
-    weight: 4
-    bigSprite: 19
-    floorSprite: 19
-    power: 50
-    fuseType: 0
-    damageAlter:
-      IgnoreOverKill: false
-    damageType: 3
-    costThrow:
-      energy: 6
-    costPrime:
-      time: 30
-    costUnprime:
-      time: 15
-    unprimeActionName: STR_UNPRIME_GRENADE
-    battleType: 4
-    blastRadius: 6
-    listOrder: 38002
-  - type: STR_AT_GRENADE #GRAPHICS NOT DONE/PLAYTEST NOT DONE
-    categories: [STR_HUMAN_TECH, STR_EXPLOSIVES, STR_GRENADES, STR_ANTITANK, STR_CONCEALABLE, STR_SPACE, STR_LAND]
-    requiresBuy:
-      - STR_AT_GRENADE_BUY
-    size: 0.1
-    costBuy: 4000
-    costSell: 2500
-    weight: 5
-    bigSprite: 19
-    floorSprite: 19
-    power: 75
-    fuseType: -2
-    damageAlter:
-      IgnoreOverKill: false
-      ArmorEffectiveness: 0.8
-      ToArmorPre: 0.25
-    damageType: 3
-    costThrow:
-      energy: 8
-    costPrime:
-      time: 40 #30
-    costUnprime:
-      time: 20 #15
-    unprimeActionName: STR_UNPRIME_GRENADE
-    invWidth: 1
-    invHeight: 2
-    battleType: 4
-    blastRadius: 3
-    listOrder: 38003
-  - type: STR_AT_LANDMINE #SCRIPT NOT DONE/GRAPHICS NOT DONE/PLAYTEST NOT DONE
-    categories: [STR_HUMAN_TECH, STR_EXPLOSIVES, STR_ANTITANK, STR_GRENADES, STR_UNDERWATER, STR_SPACE, STR_LAND]
-    requiresBuy:
-      - STR_AT_LANDMINE_BUY
-    size: 0.4
-    costBuy: 1200
-    costSell: 500
-    weight: 10
-    bigSprite: 1
-    floorSprite: 1
-    power: 100
-    damageAlter:
-      ArmorEffectiveness: 0.7
-      IgnoreOverKill: false
-      ToTime: 0.35
-      ToArmorPre: 0.35
-    costThrow:
-      energy: 25
-    costPrime:
-      time: 45
-    costUnprime:
-      time: 75
-    primeActionName: STR_PRIME_MINE
-    primeActionMessage: STR_MINE_IS_ACTIVATED
-    unprimeActionName: STR_UNPRIME_MINE
-    unprimeActionMessage: STR_MINE_IS_DEACTIVATED
-    damageType: 3
-    battleType: 5
-    armor: 40
-    blastRadius: 4
-    invWidth: 2
-    invHeight: 1
-    attraction: 15
-    listOrder: 38901
   - type: STR_RPK
     categories: [STR_HUMAN_TECH, STR_FIREARMS, STR_MACHINE_GUNS, STR_RIFLES, STR_LAND]
     requiresBuy:
@@ -503,12 +390,12 @@ items:
     hitSound: 22
     fireSound: [202, 203, 204, 205]
     hitAnimation: 26
-    power: 43
+    power: 36
     damageBonus:
       firing: 0.1
     damageAlter:
       RandomType: 7
-      ArmorEffectiveness: 1.25
+      ArmorEffectiveness: 1.15
       ToStun: 0.5
       ToHealth: 1.2
       ToTime: 0.4
@@ -600,12 +487,12 @@ items:
       firing: 0.05
     damageAlter:
       RandomType: 7
-      ArmorEffectiveness: 1.35
+      ArmorEffectiveness: 1.25
       ToStun: 0.5
       ToHealth: 1.2
       ToTime: 0.4
       ToTile: 0.25
-    power: 52
+    power: 40
     damageType: 1
     clipSize: 5
     battleType: 2
@@ -811,12 +698,12 @@ items:
     hitSound: 22
     fireSound: [202, 203, 204, 205]
     hitAnimation: 26
-    power: 48
+    power: 40
     damageBonus:
       firing: 0.1
     damageAlter:
       RandomType: 7
-      ArmorEffectiveness: 1.25
+      ArmorEffectiveness: 1.15
       ToStun: 0.5
       ToHealth: 1.2
       ToTime: 0.4
@@ -901,12 +788,12 @@ items:
     handSprite: 0
     hitSound: 22
     hitAnimation: 26
-    power: 46
+    power: 40
     damageBonus:
       firing: 0.3
     damageAlter:
       RandomType: 7
-      ArmorEffectiveness: 1.2
+      ArmorEffectiveness: 1.1
       ToStun: 0.5
       ToHealth: 1.2
       ToTime: 0.4
@@ -1002,8 +889,8 @@ items:
     invWidth: 1
     listOrder: 20133
   - type: STR_TASER_CANNON
-    # accuracyMultiplier:
-      # strength: &HeavyWeaponStrenghtMultiplier [0, 0.02]
+    accuracyMultiplier:
+      strength: &HeavyWeaponStrenghtMultiplier [0, 0.02]
   - type: STR_ADS
     compatibleAmmo: !add
       - STR_WP_5_45_CLIP_AP
@@ -1278,8 +1165,8 @@ items:
       ArmorEffectiveness: 0.9
       ToArmorPre: 0.1
   - type: STR_ALIEN_LASER_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     accuracyCloseQuarters: 85
     accuracyAuto: 45
     accuracySnap: 70
@@ -1318,62 +1205,62 @@ items:
       ToArmorPre: 0.05
     clipSize: 6
     listOrder: 30081
-  # - type: STR_PLASMA_DESTROYER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_PRECISION_PLASMA
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_SONIC_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_WARP_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_THUNDER_ARCER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_HEAVY_GAUSS
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_HEAVY_MASS_DRIVER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_DISRUPTOR_HEAVY
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_HUMAN_SONIC_HEAVY_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_ION_BLASTER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_LIGHTNING_THROWER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_IONIZER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_GAS_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_FIRE_LAUNCHER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
-  # - type: STR_INCINERATOR
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_PLASMA_DESTROYER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_PRECISION_PLASMA
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_SONIC_CANNON
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_WARP_CANNON
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_THUNDER_ARCER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_HEAVY_GAUSS
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_HEAVY_MASS_DRIVER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_DISRUPTOR_HEAVY
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_HUMAN_SONIC_HEAVY_CANNON
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_ION_BLASTER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_LIGHTNING_THROWER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_IONIZER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_GAS_CANNON
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_FIRE_LAUNCHER
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
+  - type: STR_INCINERATOR
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
   - type: STR_UAC_BFG
     accuracyMultiplier:
       firing: 0.3
       bravery: 0.7
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
   - type: STR_ASSAULT_CANNON
     compatibleAmmo: !add
       - STR_ASSAULT_CANNON_CLIP_BS
       - STR_ASSAULT_CANNON_CLIP_AA_BS
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
   - type: STR_ASSAULT_CANNON_CLIP_BS
     categories: [STR_HUMAN_TECH, STR_HEAVY_WEAPONS, STR_CANNONS, STR_FIREARMS, STR_CLIPS, STR_LAND]
     requiresBuy:
@@ -1436,8 +1323,8 @@ items:
     attraction: 15
     listOrder: 23420
   - type: STR_NUCLEAR_HEAVY_LASER
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     hitAnimation: 232
     damageType: 3
     blastRadius: 1
@@ -1452,8 +1339,8 @@ items:
     accuracyAimed: 105
     tuSnap: 35
   - type: STR_HMG
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     compatibleAmmo: !add
       - STR_HMG_TRACER_CLIP
   - type: STR_HMG_TRACER_CLIP
@@ -1495,8 +1382,8 @@ items:
     handSprite: 2600
     bulletSprite: 3
     bulletSpeed: 4
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     fireSound: [150,151,152]
     reloadSound: 153
     compatibleAmmo:
@@ -1795,8 +1682,8 @@ items:
     listOrder: 34000
   - type: STR_VAR_CANNON
     shotgunChoke: 70
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     compatibleAmmo: !add
       - STR_VAR_TRACITE_CLIP
       - STR_VAR_FLAK_CLIP
@@ -1812,7 +1699,7 @@ items:
     requiresBuy:
       - STR_VAR_CANNON
       - STR_SHARE_TRACITE_TECH
-    monthlyBuyLimit: 6      
+    monthlyBuyLimit: 6
     nameAsAmmo: (TRACITE)
     categories: [STR_XCOM_TECH, STR_FIREARMS, STR_CANNONS, STR_INCENDIARIES, STR_HEAVY_WEAPONS, STR_CLIPS, STR_LAND]
     size: 0.2
@@ -2362,9 +2249,8 @@ items:
     floorSprite: 2
     hidePower: true
     power: 0
-    # spawnUnit: STR_MINI_MORTAR_STAR #dont think I need a custom one
-    # spawnUnitFaction: 1
-    spawnItem: STR_HARMLESS_FLARE_ELERIUM
+    spawnUnit: STR_MINI_MORTAR_STAR #dont think I need a custom one
+    spawnUnitFaction: 1
     damageType: 2
     blastRadius: 0
     clipSize: 2
@@ -2493,13 +2379,13 @@ items:
       - STR_BLACKOPS_DMR_CLIP
       - STR_BLACKOPS_DMR_AA_CLIP
     accuracyCloseQuarters: 85
-    accuracySnap: 70
+    accuracySnap: 65
     accuracyAimed: 120
     accuracyAuto: 50
-    tuAuto: 40
+    tuAuto: 44
     autoShots: 2
-    tuSnap: 30
-    tuAimed: 60
+    tuSnap: 32
+    tuAimed: 64
     costThrow:
       energy: 20
     battleType: 1
@@ -2644,10 +2530,10 @@ items:
     tuSnap: 19 #22
     tuAimed: 48 #62
     tuLoad: 20
-    aimRange: 33 
+    aimRange: 33
     snapRange: 17 #22  More snap range is for things with scopes.
-    # Warzaw pact equivalent of colt commando. 
-    # General opinion of this weapon is not so good. Complains about insufficient accuracy. 
+    # Warzaw pact equivalent of colt commando.
+    # General opinion of this weapon is not so good. Complains about insufficient accuracy.
     # -> Stats weaker than colt commando, especially at range.
   - type: STR_AKSU74
     costBuy: 1600 #3200
@@ -2684,7 +2570,7 @@ items:
     tuAimed: 55 #70
     autoRange: 14 #11
     snapRange: 18 #16
-    # Updated design of ak47, fixed autoshot weakness. 
+    # Updated design of ak47, fixed autoshot weakness.
   - type: STR_AKM
     costBuy: 1500 #2500
     costSell: 1000 #1550
@@ -2902,7 +2788,7 @@ items:
     weight: 5
     bigSprite: 410 #check this
     floorSprite: 395 #check this
-    handSprite: 2520 #check this 
+    handSprite: 2520 #check this
     bulletSprite: 1
     bulletSpeed: 32
     fireSound: [180,181,182,183]
@@ -3264,7 +3150,7 @@ items:
     armor: 30
     attraction: 15
     listOrder: 21100
-    # This gun was severely underpowered. It's a pretty popular gun, no reason why it 
+    # This gun was severely underpowered. It's a pretty popular gun, no reason why it
     # should be bad. Similar to mac10 now, but a little less powerful.
   - type: STR_UZI
     compatibleAmmo: !add
@@ -3288,7 +3174,7 @@ items:
     autoShots: 8 #6     Wiki says fire rate of a micro uzi is 1200
     sprayWaypoints: 2
     # The Kiryu Kai used this weapon, so it should be somewhat good. Made 2x2 and two handed.
-    # Essentially a two-handed uzi that gains 10% accuracy because it is two handed. 
+    # Essentially a two-handed uzi that gains 10% accuracy because it is two handed.
     # Power level similar to an mp5 mid range (15 tiles). Better at close range, worse at long range.
     # Long range similar to a pistol.
   - type: STR_MINEBEA_UZI
@@ -3426,7 +3312,7 @@ items:
     autoRange: 7 #9
     snapRange: 11 #12
     aimRange: 20 #0
-    dropoff: 3 #2 
+    dropoff: 3 #2
     confSnap:
       name: STR_BURST_SNAP
       shots: 3
@@ -3570,7 +3456,7 @@ items:
     bigSprite: 390
     floorSprite: 388
     handSprite: 2480
-    bulletSprite: 5 
+    bulletSprite: 5
     fireSound: 189
     reloadSound: 190
     compatibleAmmo:
@@ -3580,7 +3466,7 @@ items:
       - STR_STURMPISTOLE_HE_CLIP
       - STR_STURMPISTOLE_SMOKE_CLIP
       - STR_STURMPISTOLE_GAS_CLIP
-    accuracyCloseQuarters: 100 #ADJUST THESE STATS PLEASE 
+    accuracyCloseQuarters: 100 #ADJUST THESE STATS PLEASE
     accuracyAimed: 40
     tuAimed: 40
     tuLoad: 12
@@ -3734,7 +3620,7 @@ items:
     fireSound: [166,167,168]
     reloadSound: 171
     twoHanded: true
-    accuracyCloseQuarters: 95 #ADJUST THESE STATS PLEASE 
+    accuracyCloseQuarters: 95 #ADJUST THESE STATS PLEASE
     oneHandedPenalty: 90
     accuracyAuto: 55 #45
     accuracySnap: 80 #75
@@ -3875,7 +3761,7 @@ items:
     fireSound: [166,167,168]
     reloadSound: 171
     twoHanded: true
-    accuracyCloseQuarters: 95 #ADJUST THESE STATS PLEASE 
+    accuracyCloseQuarters: 95 #ADJUST THESE STATS PLEASE
     oneHandedPenalty: 90
     accuracyAuto: 55 #45
     accuracySnap: 80 #75
@@ -3885,7 +3771,7 @@ items:
     tuAimed: 45
     snapRange: 18 #16
     autoRange: 14 #11
-    aimRange: 7 #10, small shotgun is 3 
+    aimRange: 7 #10, small shotgun is 3
     shotgunChoke: 50
     ammo:
       0:
@@ -3959,7 +3845,7 @@ items:
     requiresBuy:
       - STR_TRACITETHROWER
       - STR_SHARE_TRACITE_TECH
-    monthlyBuyLimit: 6      
+    monthlyBuyLimit: 6
     categories: [STR_HUMAN_TECH, STR_INCENDIARIES, STR_HEAVY_WEAPONS, STR_CLIPS, STR_LAND]
     size: 0.2
     costBuy: 15000
@@ -4530,7 +4416,7 @@ items:
     bigSprite: 188
     weight: 0
     invWidth: 2
-    invHeight: 3  
+    invHeight: 3
   - type: STR_BLACKOPS_SMART_AUTO_SHOTGUN_FLECHETTE_SHELLS
     nameAsAmmo: (FLECHETTE)
     categories: [STR_HUMAN_TECH, STR_FIREARMS, STR_SHOTGUNS, STR_CLIPS, STR_LAND]
@@ -4736,8 +4622,6 @@ items:
       - STR_ALLOY_FLARE_PISTOL_CLIP
       - STR_FLARE_PISTOL_CLIP
       - STR_ILLUMINATOR_CLIP
-      - STR_ILLUMINATOR_TRACE_CLIP
-      - STR_ILLUMINATOR_ELERIUM_CLIP
     accuracyCloseQuarters: 133
     accuracyAimed: 45
     tuAimed: 28
@@ -4763,12 +4647,10 @@ items:
     bulletSprite: 5 #consider a blue fireball?
     fireSound: 189
     reloadSound: 190
-    compatibleAmmo: #add more 
+    compatibleAmmo: #add more
       - STR_ALLOY_FLARE_PISTOL_CLIP
       - STR_FLARE_PISTOL_CLIP
       - STR_ILLUMINATOR_CLIP
-      - STR_ILLUMINATOR_TRACE_CLIP
-      - STR_ILLUMINATOR_ELERIUM_CLIP
       - STR_STURMPISTOLE_INC_CLIP
       - STR_STURMPISTOLE_HE_CLIP
       - STR_STURMPISTOLE_SMOKE_CLIP
@@ -4801,12 +4683,10 @@ items:
     bulletSprite: 5 #consider a blue fireball?
     fireSound: 189
     reloadSound: 190
-    compatibleAmmo: #add more 
+    compatibleAmmo: #add more
       - STR_ALLOY_FLARE_PISTOL_CLIP
       - STR_FLARE_PISTOL_CLIP
       - STR_ILLUMINATOR_CLIP
-      - STR_ILLUMINATOR_TRACE_CLIP
-      - STR_ILLUMINATOR_ELERIUM_CLIP
       - STR_STURMPISTOLE_INC_CLIP
       - STR_STURMPISTOLE_HE_CLIP
       - STR_STURMPISTOLE_SMOKE_CLIP
@@ -4827,10 +4707,8 @@ items:
     listOrder: 34471
   - type: STR_FLARE_PISTOL_CLIP
     nameAsAmmo: (INCENDIARY)
-    spawnItem: STR_HARMLESS_FLARE
     listOrder: 34461
   - type: STR_ALLOY_FLARE_PISTOL_CLIP
-    spawnItem: STR_HARMLESS_FLARE_TRACE
     nameAsAmmo: (ALLOY|INCENDIARY)
     categories: [STR_PISTOLS, STR_HUMAN_TECH, STR_INCENDIARIES, STR_CONCEALABLE, STR_SPORTS, STR_BEACH, STR_CLIPS, STR_SPACE, STR_LAND]
     size: 0.1
@@ -4843,7 +4721,7 @@ items:
     power: 45
     damageType: 2
     damageAlter:
-      FireBlastCalc: false 
+      FireBlastCalc: false
       FixRadius: 2
       ToMorale: 20.0
       ToTime: 0.75
@@ -4866,9 +4744,8 @@ items:
     floorSprite: 2
     hidePower: true
     power: 0
-    #spawnUnit: STR_ILLUMINATOR_FLARE
-    #spawnUnitFaction: 1
-    spawnItem: STR_HARMLESS_FLARE
+    spawnUnit: STR_ILLUMINATOR_FLARE
+    spawnUnitFaction: 1
     damageType: 2
     blastRadius: 0
     clipSize: 1
@@ -4882,137 +4759,6 @@ items:
     invHeight: 1
     armor: 25
     attraction: 16
-    listOrder: 34462 #check this
-  - type: STR_ILLUMINATOR_TRACE_CLIP
-    nameAsAmmo: (TRACE|ILLUMINATOR)
-    categories: [STR_PISTOLS, STR_HUMAN_TECH, STR_FLARE, STR_CONCEALABLE, STR_SPORTS, STR_BEACH, STR_CLIPS, STR_SPACE, STR_LAND]
-    size: 0.1
-    requiresBuy:
-      - STR_SHARE_TRACITE_TECH
-    costBuy: 1000
-    costSell: 700
-    weight: 2
-    bigSprite: 293 #get a new sprite soon please
-    floorSprite: 2
-    hidePower: true
-    power: 0
-    spawnItem: STR_HARMLESS_FLARE_TRACE
-    damageType: 2
-    blastRadius: 0
-    clipSize: 1
-    battleType: 2
-    costThrow:
-      energy: 12
-      time: 30
-    flatThrow:
-      time: true
-    invWidth: 1
-    invHeight: 1
-    armor: 25
-    attraction: 16
-    listOrder: 34463 #check this
-  - type: STR_ILLUMINATOR_ELERIUM_CLIP
-    nameAsAmmo: (E-115|ILLUMINATOR)
-    categories: [STR_PISTOLS, STR_HUMAN_TECH, STR_FLARE, STR_CONCEALABLE, STR_SPORTS, STR_BEACH, STR_CLIPS, STR_SPACE, STR_LAND]
-    size: 0.1
-    requiresBuy:
-      - STR_SHARE_ELERIUM_EXPLOSIVES_TECH
-    costBuy: 5000
-    costSell: 3500
-    weight: 2
-    bigSprite: 293 #get a new sprite soon please
-    floorSprite: 2
-    hidePower: true
-    power: 0
-    spawnItem: STR_HARMLESS_FLARE_ELERIUM
-    damageType: 2
-    blastRadius: 0
-    clipSize: 1
-    battleType: 2
-    costThrow:
-      energy: 12
-      time: 30
-    flatThrow:
-      time: true
-    invWidth: 1
-    invHeight: 1
-    armor: 25
-    attraction: 16
-    listOrder: 34464 #check this
-  - type: STR_HARMLESS_FLARE
-    categories: [STR_CORPSES]
-    requiresBuy:
-      - STR_TROLLIUM
-    size: 0.1
-    weight: 3
-    bigSprite: 179 #get a new sprite soon please
-    floorSprite: 100 #GET A NEW SPRITE 
-    power: 16
-    damageAlter:
-      IgnoreOverKill: false
-      ToTime: 0
-      ToHealth: 0
-      ToArmor: 0
-    damageType: 3
-    battleType: 10
-    armor: 65
-    fuseType: -3
-    fuseTriggerEvents:
-      defaultBehavior: true
-    invWidth: 1
-    invHeight: 1
-    hiddenOnMinimap: true
-    attraction: 15
-    listOrder: 34462 #check this
-  - type: STR_HARMLESS_FLARE_TRACE
-    categories: [STR_CORPSES]
-    requiresBuy:
-      - STR_TROLLIUM
-    size: 0.1
-    weight: 3
-    bigSprite: 179 #get a new sprite soon please
-    floorSprite: 100 #GET A NEW SPRITE 
-    power: 19
-    damageAlter:
-      IgnoreOverKill: false
-      ToTime: 0
-      ToHealth: 0
-      ToArmor: 0
-    damageType: 3
-    battleType: 10
-    armor: 65
-    fuseType: -3
-    fuseTriggerEvents:
-      defaultBehavior: true
-    invWidth: 1
-    invHeight: 1
-    hiddenOnMinimap: true
-    attraction: 15
-    listOrder: 34462 #check this
-  - type: STR_HARMLESS_FLARE_ELERIUM
-    categories: [STR_CORPSES]
-    requiresBuy:
-      - STR_TROLLIUM
-    size: 0.1
-    weight: 3
-    bigSprite: 179 #get a new sprite soon please
-    floorSprite: 100 #GET A NEW SPRITE 
-    power: 26
-    damageAlter:
-      IgnoreOverKill: false
-      ToTime: 0
-      ToHealth: 0
-      ToArmor: 0
-    damageType: 3
-    battleType: 10
-    armor: 65
-    fuseType: -3
-    fuseTriggerEvents:
-      defaultBehavior: true
-    invWidth: 1
-    invHeight: 1
-    hiddenOnMinimap: true
-    attraction: 15
     listOrder: 34462 #check this
   - type: STR_BLASTER_MULTI_BOMB
     listOrder: 34451
@@ -5155,8 +4901,8 @@ items:
       ToStun: 0.5
     listOrder: 22671
   - type: STR_HEAVY_LASER_MIB
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     compatibleAmmo: !add
       - STR_HEAVY_LASER_MIB_WV_CLIP
   - type: STR_HEAVY_LASER_MIB_WV_CLIP
@@ -5367,8 +5113,8 @@ items:
       - STR_MUCKSTAR_CANNON_CLIP
       - STR_MUCKSTAR_CANNON_DENSE_CLIP
     accuracyCloseQuarters: 35
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     accuracyAimed: 95
     tuAimed: 33
     tuLoad: 25
@@ -5503,7 +5249,7 @@ items:
     autoShots: 10
     confSnap:
       shots: 3
-      followProjectiles: false   # the camera stays still while shooting (prevents 
+      followProjectiles: false   # the camera stays still while shooting (prevents
     sprayWaypoints: 2
     snapRange: 12
     autoRange: 17
@@ -5787,7 +5533,7 @@ items:
     hitSound: 81
     hitAnimation: 0
     damageType: 3
-    power: 80 #Balance this 
+    power: 80 #Balance this
     damageAlter:
       IgnoreOverKill: false
       FixRadius: -1
@@ -5832,7 +5578,7 @@ items:
     hitSound: 81
     hitAnimation: 0
     damageType: 3
-    power: 120 #Balance this 
+    power: 120 #Balance this
     damageAlter:
       IgnoreOverKill: false
       FixRadius: -1
@@ -5881,7 +5627,7 @@ items:
     weight: 12
     bigSprite: 259 #check appropiate dimensions!
     floorSprite: 12 #check this
-    hitSound: 13 #check this 
+    hitSound: 13 #check this
     hitAnimation: 26 #check this
     damageType: 6
     power: 50 #check if not too op
@@ -5905,7 +5651,7 @@ items:
     transferTime: 48
     weight: 12
     bigSprite: 259 #check appropiate dimensions!
-    floorSprite: 12 #check this 
+    floorSprite: 12 #check this
     hitSound: 0 #check this
     hitAnimation: 192
     explosionHitSound: 116
@@ -6080,7 +5826,7 @@ items:
     floorSprite: 0
     handSprite: 0
     bulletSprite: 4
-    bulletSpeed: 16 #check these 
+    bulletSpeed: 16 #check these
     fireSound: [136,137,138,131,139]
     sprayWaypoints: 2 #check if this isn't op
     compatibleAmmo:
@@ -6096,7 +5842,7 @@ items:
     tuSnap: 30
     confSnap:
       shots: 2
-      followProjectiles: false   # the camera stays still while shooting (prevents 
+      followProjectiles: false   # the camera stays still while shooting (prevents
     tuAimed: 45
     battleType: 1
     fixedWeapon: true
@@ -6179,7 +5925,7 @@ items:
     powerRangeThreshold: 16
     powerRangeReduction: 2
     damageAlter:
-      ArmorEffectiveness: 1.25 # 1.5, check this 
+      ArmorEffectiveness: 1.25 # 1.5, check this
       IgnoreOverKill: false
       toTile: 0.33 #0.25 on HWP
       RandomType: 7
@@ -6295,7 +6041,7 @@ items:
     damageType: 2
     damageAlter:
       RandomType: 3
-      FireBlastCalc: false 
+      FireBlastCalc: false
       FixRadius: 1
     clipSize: 15
     battleType: 2
@@ -6330,8 +6076,8 @@ items:
     listOrder: 33851
   - type: STR_PROXIMITY_TRACITE_FLARE
     requiresBuy:
-      - STR_SHARE_TRACITE_TECH                
-    monthlyBuyLimit: 15                              
+      - STR_SHARE_TRACITE_TECH
+    monthlyBuyLimit: 15
     categories: [STR_HUMAN_TECH, STR_EQUIPMENT, STR_CONCEALABLE, STR_LABOR, STR_FLARE, STR_SPORTS, STR_BEACH, STR_SPACE, STR_LAND]
     size: 0.1
     costBuy: 1500
@@ -6373,7 +6119,7 @@ items:
       proximityTrigger: true
     armor: 35
     attraction: 15
-    listOrder: 46287	
+    listOrder: 46287
   - type: STR_HWP_FLARE
     weight: 0
     bigSprite: 483
@@ -6402,7 +6148,7 @@ items:
     power: 30
     damageType: 2
     damageAlter:
-      FireBlastCalc: false 
+      FireBlastCalc: false
       FixRadius: 2
       RandomType: 3
     clipSize: 10
@@ -6451,7 +6197,7 @@ items:
     weight: 7
     bigSprite: 220
     floorSprite: 246
-    handSprite: 2136 #fix this 
+    handSprite: 2136 #fix this
     bulletSprite: 3
     fireSound: [172,173,174]
     reloadSound: [176,175]
@@ -6468,7 +6214,7 @@ items:
     accuracySnap: 35
     accuracyAimed: 65
     accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
       firing: 0.5
     tuSnap: 26
     tuAimed: 66
@@ -6716,20 +6462,20 @@ items:
     attraction: 18
     listOrder: 23193
   - type: STR_LIGHT_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     compatibleAmmo: !add
       - STR_LC_TRACITE_AMMO
       - STR_LC_ELERIUM_AMMO
   - type: STR_HEAVY_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     compatibleAmmo: !add
       - STR_HC_TRACITE_AMMO
       - STR_HC_ELERIUM_AMMO
   - type: STR_AUTO_CANNON
-    # accuracyMultiplier:
-      # strength: *HeavyWeaponStrenghtMultiplier
+    accuracyMultiplier:
+      strength: *HeavyWeaponStrenghtMultiplier
     compatibleAmmo: !add
       - STR_AC_TRACITE_AMMO
       - STR_AC_ELERIUM_AMMO
@@ -7060,7 +6806,7 @@ items:
     accuracyCloseQuarters: 75
     accuracySnap: 34 #68
     accuracyAimed: 53 #105
-    tuSnap: 24 #29 
+    tuSnap: 24 #29
     tuAimed: 35 #40
     tuLoad: 20
     aimRange: 24 # 21
@@ -7429,7 +7175,7 @@ items:
     damageAlter:
       RandomType: 2
       ArmorEffectiveness: 0.2
-      FireBlastCalc: false 
+      FireBlastCalc: false
       IgnoreOverKill: false
       ToItem: 0.5
       ToMorale: 20.0
@@ -7465,7 +7211,7 @@ items:
     damageAlter:
       RandomType: 2
       ArmorEffectiveness: 0.2
-      FireBlastCalc: false 
+      FireBlastCalc: false
       IgnoreOverKill: false
       ToItem: 0.5
       ToMorale: 20.0
@@ -7550,9 +7296,8 @@ items:
     hitAnimation: 26 #fix this
     power: 0
     hidePower: true
-    # spawnUnit: STR_MINI_MORTAR_STAR #maybe change size?
-    # spawnUnitFaction: 1
-    spawnItem: STR_HARMLESS_FLARE_TRACE
+    spawnUnit: STR_MINI_MORTAR_STAR #maybe change size?
+    spawnUnitFaction: 1
     damageType: 2
     battleType: 2
     blastRadius: 0
@@ -7582,9 +7327,8 @@ items:
     hitAnimation: 26 #fix this
     power: 0
     hidePower: true
-    # spawnUnit: STR_MINI_MORTAR_STAR #maybe change size?
-    # spawnUnitFaction: 1
-    spawnItem: STR_HARMLESS_FLARE_TRACE
+    spawnUnit: STR_MINI_MORTAR_STAR #maybe change size?
+    spawnUnitFaction: 1
     damageType: 2
     battleType: 2
     blastRadius: 0
@@ -7714,9 +7458,8 @@ items:
     hitAnimation: 26 #fix this
     power: 0
     hidePower: true
-    # spawnUnit: STR_MORTAR_STAR
-    # spawnUnitFaction: 1
-    spawnItem: STR_HARMLESS_FLARE_ELERIUM
+    spawnUnit: STR_MORTAR_STAR
+    spawnUnitFaction: 1
     damageType: 2
     battleType: 2
     blastRadius: 0
@@ -7765,7 +7508,7 @@ items:
     attraction: 26
     listOrder: 30860
   - type: STR_PLASMA_GATLER_CLIP
-    categories: [STR_ALIEN_TECH, STR_PLASMA, STR_MACHINE_GUNS, STR_CLIPS, STR_SPACE, STR_LAND]  
+    categories: [STR_ALIEN_TECH, STR_PLASMA, STR_MACHINE_GUNS, STR_CLIPS, STR_SPACE, STR_LAND]
     power: 66
     requires:
       - STR_PLASMA_GATLER_CLIP
@@ -7786,7 +7529,7 @@ items:
       ToStun: 0.75
       RandomWound: false
       ToWound: 0.12
-      FireThreshold: 25.0
+      FireThreshold: 25
     clipSize: 120
     battleType: 2
     recoveryPoints: 5
@@ -7813,7 +7556,7 @@ items:
     floorSprite: 4
     hitSound: 13
     hitAnimation: 26
-    power: 65
+    power: 37
     damageType: 1
     damageAlter:
       RandomType: 7
@@ -7821,7 +7564,7 @@ items:
       ToHealth: 1.2
       ToTime: 0.4
       ToTile: 0.25
-      ArmorEffectiveness: 1.45
+      ArmorEffectiveness: 1.35
     clipSize: 7
     costThrow:
       energy: 4
@@ -7861,7 +7604,7 @@ items:
     damageAlter:
       ArmorEffectiveness: 1.0
   - type: STR_COLT45
-    tuSnap: 19 #18 
+    tuSnap: 19 #18
     compatibleAmmo: !add
       - STR_COLT45_AP_CLIP
       - STR_COLT45_HP_CLIP
@@ -7878,7 +7621,7 @@ items:
     floorSprite: 4
     hitSound: 22
     hitAnimation: 26
-    power: 36 #30
+    power: 28 #30
     damageType: 1
     damageAlter:
       RandomType: 7
@@ -7886,7 +7629,7 @@ items:
       ToHealth: 1.2
       ToTime: 0.4
       ToTile: 0.25
-      ArmorEffectiveness: 1.35
+      ArmorEffectiveness: 1.25
     clipSize: 7
     costThrow:
       energy: 4
@@ -7938,14 +7681,14 @@ items:
     floorSprite: 4
     hitSound: 22
     hitAnimation: 26
-    power: 36
+    power: 28
     damageAlter:
       RandomType: 7
       ToStun: 0.5
       ToHealth: 1.2
       ToTime: 0.4
       ToTile: 0.25
-      ArmorEffectiveness: 1.35
+      ArmorEffectiveness: 1.25
     damageType: 1
     clipSize: 10
     costThrow:
@@ -9023,7 +8766,7 @@ items:
     # costSell: 5000
     # weight: 2
     # bigSprite: 430 #CHECK
-    # handSprite: 2552 #CHECK 
+    # handSprite: 2552 #CHECK
     # meleeHitSound: 70 #CHECK
     # meleeAnimation: 0
     # power: 26
@@ -9199,6 +8942,11 @@ items:
     costBuy: 8000
     costSell: 5000
     listOrder: 16731
+  - type: STR_BLACKOPS_NIGHTVISION
+    categories: [STR_HUMAN_TECH, STR_OUTFITS]
+    size: 1.0
+    costSell: 7000
+    listOrder: 16732
   - type: STR_NIGHT_JUMPSUIT
     categories: [STR_HUMAN_TECH, STR_OUTFITS]
     size: 0.9
@@ -9231,7 +8979,7 @@ items:
     categories: [STR_HUMAN_TECH, STR_GRENADES, STR_INCAPACITATE, STR_CONCEALABLE, STR_SPACE, STR_LAND]
     size: 0.1
     weight: 3
-    bigSprite: 195 #924 CHECK ALL OF THESE 
+    bigSprite: 195 #924 CHECK ALL OF THESE
     floorSprite: 197 #820
     handSprite: 196 #1656
     bulletSprite: 0 #18
@@ -9728,7 +9476,7 @@ items:
     costSell: 8700
     weight: 3
     bigSprite: 265
-    floorSprite: 2 #add one 
+    floorSprite: 2 #add one
     hitSound: 13
     hitAnimation: 26
     power: 16 #20
@@ -9796,7 +9544,7 @@ items:
   - type: STR_TRACITE_CHARGE
     requiresBuy:
       - STR_BREACHING_CHARGE_BUY
-      - STR_SHARE_TRACITE_TECH      
+      - STR_SHARE_TRACITE_TECH
     categories: [STR_HUMAN_TECH, STR_BREACHING_TOOLS ,STR_LAND STR_SPACE]
     size: 0.2
     costBuy: 1500
@@ -10015,7 +9763,7 @@ items:
     recover: false
     blastRadius: 100
     listOrder: 38111
-    isExplodingInHands: true 
+    isExplodingInHands: true
   - type: STR_TERRAFORMER
     size: 0.2
     costSell: 300
@@ -10052,7 +9800,7 @@ items:
     recover: false
     blastRadius: 500
     listOrder: 38111
-    isExplodingInHands: true 
+    isExplodingInHands: true
   - type: STR_PTRD41
     categories: [STR_HUMAN_TECH, STR_FIREARMS, STR_HEAVY_WEAPONS, STR_ANTITANK, STR_LAND]
     requiresBuy:
@@ -10077,7 +9825,7 @@ items:
     tuSnap: 70
     accuracyMultiplier:
       firing: &AntiTankFiringAccuracyBonus [0.0, 0.005]
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 15
     aimRange: 40
@@ -10227,7 +9975,7 @@ items:
     weight: 9
     bigSprite: 411 #check this
     floorSprite: 396 #check this
-    handSprite: 2528 #check this 
+    handSprite: 2528 #check this
     bulletSprite: 2
     fireSound: [192,194,195]
     reloadSound: 197
@@ -10283,7 +10031,7 @@ items:
     tuSnap: 70
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 12
     aimRange: 35
@@ -10397,7 +10145,7 @@ items:
     weight: 5
     bigSprite: 276
     floorSprite: 335
-    explosionHitSound: 179 
+    explosionHitSound: 179
     hitAnimation: 0
     power: 50
     damageBonus:
@@ -10441,7 +10189,7 @@ items:
     tuSnap: 60
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 18
     aimRange: 40
@@ -10543,7 +10291,7 @@ items:
     tuSnap: 60
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 18
     aimRange: 40
@@ -10557,7 +10305,7 @@ items:
     armor: 20
     attraction: 22
     listOrder: 22080
-  - type: STR_RT20_AP_CLIP 
+  - type: STR_RT20_AP_CLIP
     nameAsAmmo: (AP)
     categories: [STR_HUMAN_TECH, STR_FIREARMS, STR_ANTITANK, STR_HEAVY_WEAPONS, STR_CLIPS, STR_LAND]
     requiresBuy:
@@ -10584,7 +10332,7 @@ items:
     invWidth: 1
     invHeight: 2
     listOrder: 22081
-  - type: STR_RT20_AP_BIG_CLIP 
+  - type: STR_RT20_AP_BIG_CLIP
     nameAsAmmo: (AP)
     categories: [STR_HUMAN_TECH, STR_FIREARMS, STR_ANTITANK, STR_HEAVY_WEAPONS, STR_CLIPS, STR_LAND]
     requiresBuy:
@@ -10702,7 +10450,7 @@ items:
     tuSnap: 75
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 18
     aimRange: 44
@@ -10859,7 +10607,7 @@ items:
     tuSnap: 70
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 18
     aimRange: 44
@@ -10963,6 +10711,315 @@ items:
     invWidth: 1
     invHeight: 1
     listOrder: 47311
+#spawn UAV
+#flare test
+  - &STR_LIVING_FLARE_R
+    type: STR_LIVING_FLARE_R
+    categories: [STR_HUMAN_TECH, STR_EQUIPMENT]
+    size: 0.1
+    weight: 7
+    bigSprite: 179 #179
+    floorSprite: 100 #100
+    handSprite: 0
+    power: 16 #15 electro, 18 tracite, 25000
+    costThrow:
+      energy: 14
+    battleType: 10
+    armor: 30
+    listOrder: 46287
+    fuseType: -8
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+    recover: false
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    listOrder: 46261
+    fixedWeapon: true
+    hiddenOnMinimap: true
+    isExplodingInHands: true
+  - type: STR_LIVING_FLARE_L
+    refNode: *STR_LIVING_FLARE_R
+  - type: STR_LIVING_FLARE_I
+    refNode: *STR_LIVING_FLARE_R
+    defaultInventorySlot: STR_GROUND #testing!
+    fixedWeapon: false
+  - type: STR_LIVING_FLARE_SMOKE_I
+    refNode: *STR_LIVING_FLARE_R
+    hitAnimation: 168
+    power: 30
+    battleType: 4
+    damageType: 9
+    blastRadius: 1
+    fuseType: 0
+    fixedWeapon: false
+    defaultInventorySlot: STR_GROUND #testing!
+    damageAlter:
+      ToItem: 0
+  - type: STR_LIVING_MINI_MORTAR_SHELL_FLARE_R
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -10
+    power: 18
+  - type: STR_LIVING_MINI_MORTAR_SHELL_FLARE_L
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -10
+    power: 18
+  - type: STR_LIVING_MINI_MORTAR_SHELL_FLARE_I
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -10
+    power: 18
+    defaultInventorySlot: STR_GROUND #testing!
+    fixedWeapon: false
+  - type: STR_LIVING_MINI_MORTAR_SHELL_SMOKE_I
+    refNode: *STR_LIVING_FLARE_R
+    hitAnimation: 168
+    power: 35
+    battleType: 4
+    damageType: 9
+    blastRadius: 2
+    fuseType: 0
+    fixedWeapon: false
+    defaultInventorySlot: STR_GROUND #testing!
+    damageAlter:
+      ToItem: 0
+  - type: STR_LIVING_MORTAR_SHELL_FLARE_R
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -14
+    power: 25
+  - type: STR_LIVING_MORTAR_SHELL_FLARE_L
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -14
+    power: 25
+  - type: STR_LIVING_MORTAR_SHELL_FLARE_I
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -14
+    power: 25
+    defaultInventorySlot: STR_GROUND #testing!
+    fixedWeapon: false
+  - type: STR_LIVING_MORTAR_SHELL_SMOKE_I
+    refNode: *STR_LIVING_FLARE_R
+    hitAnimation: 168
+    power: 60
+    battleType: 4
+    damageType: 9
+    blastRadius: 3
+    fuseType: 0
+    fixedWeapon: false
+    defaultInventorySlot: STR_GROUND #testing!
+    damageAlter:
+      ToItem: 0
+  - type: STR_LIVING_M3_CARL_GUSTAV_FLARE_L
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -12
+    power: 20
+  - type: STR_LIVING_M3_CARL_GUSTAV_FLARE_R
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -12
+    power: 20
+  - type: STR_LIVING_M3_CARL_GUSTAV_FLARE_I
+    refNode: *STR_LIVING_FLARE_R
+    fuseType: -12
+    power: 20
+    defaultInventorySlot: STR_GROUND #testing!
+    fixedWeapon: false
+  - type: STR_LIVING_M3_CARL_GUSTAV_SMOKE_I
+    refNode: *STR_LIVING_FLARE_R
+    hitAnimation: 168
+    power: 45
+    battleType: 4
+    damageType: 9
+    blastRadius: 3
+    fuseType: 0
+    fixedWeapon: false
+    defaultInventorySlot: STR_GROUND #testing!
+    damageAlter:
+      ToItem: 0
+  - type: STR_LIVING_PROXIMITY_I
+    refNode: *STR_LIVING_FLARE_R
+    hitAnimation: 0
+    floorSprite: 21
+    power: 50
+    hitSound: 0
+    damageAlter:
+      ToTime: 0.20
+    battleType: 4
+    damageType: 3
+    blastRadius: 3
+    fuseType: -2
+    fixedWeapon: false
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+      proximityExplode: true
+    isExplodingInHands: false
+    defaultInventorySlot: STR_GROUND #testing!
+  - type: STR_LIVING_FLARE
+    categories: [STR_CORPSES]
+    name: STR_FLARE
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    floorSprite: 100
+    handSprite: 0
+    costThrow:
+      energy: 14
+    battleType: 11
+    armor: 30
+    listOrder: 46287
+    recover: false
+    hiddenOnMinimap: true
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    listOrder: 46263
+#flare test
+  - type: STR_LIVING_MINI_FLARE_R
+    categories: [STR_HUMAN_TECH, STR_EQUIPMENT]
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    floorSprite: 100
+    handSprite: 0
+    power: 10 #15 electro, 18 tracite, 25000
+    costThrow:
+      energy: 14
+    battleType: 10
+    armor: 30
+    listOrder: 46287
+    fuseType: -3
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+    recover: false
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    listOrder: 46261
+    fixedWeapon: true
+    hiddenOnMinimap: true
+    defaultInventorySlot: STR_RIGHT_HAND
+  - type: STR_LIVING_MINI_FLARE_L
+    categories: [STR_HUMAN_TECH, STR_EQUIPMENT]
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    floorSprite: 100
+    handSprite: 0
+    power: 10 #15   , 18 tracite, 25000
+    costThrow:
+      energy: 14
+    battleType: 10
+    armor: 30
+    listOrder: 46287
+    fuseType: -3
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+    recover: false
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    listOrder: 46261
+    fixedWeapon: true
+    hiddenOnMinimap: true
+    defaultInventorySlot: STR_LEFT_HAND
+  - type: STR_LIVING_MINI_FLARE_I
+    categories: [STR_HUMAN_TECH, STR_EQUIPMENT]
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    floorSprite: 100
+    handSprite: 0
+    power: 10 #15 electro, 18 tracite, 25000
+    costThrow:
+      energy: 14
+    battleType: 10
+    armor: 100
+    listOrder: 46287
+    fuseType: -1
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+    recover: false
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    hiddenOnMinimap: true
+    listOrder: 46262
+  - type: STR_LIVING_MINI_FLARE_SMOKE_I
+    categories: [STR_HUMAN_TECH, STR_EQUIPMENT]
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    hitAnimation: 168
+    floorSprite: 100
+    handSprite: 0
+    power: 40
+    battleType: 4
+    armor: 30
+    damageType: 9
+    blastRadius: 1
+    fuseType: 0
+    damageAlter:
+      ToItem: 0
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+    recover: false
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    hiddenOnMinimap: true
+    isExplodingInHands: true
+    listOrder: 46262
+  - type: STR_LIVING_MINI_PROXIMITY_I
+    categories: [STR_HUMAN_TECH, STR_EQUIPMENT]
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    hitAnimation: 0
+    floorSprite: 21
+    handSprite: 0
+    power: 30
+    hitSound: 0
+    damageAlter:
+      ToTime: 0.20
+    battleType: 4
+    armor: 30
+    damageType: 3
+    blastRadius: 3
+    fuseType: -2
+    fuseTriggerEvents:
+      defaultBehavior: true
+      throwTrigger: false
+      proximityExplode: true
+    recover: false
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    hiddenOnMinimap: false
+    isExplodingInHands: false
+    listOrder: 46262
+  - type: STR_LIVING_MINI_FLARE
+    categories: [STR_CORPSES]
+    name: STR_FLARE
+    size: 0.1
+    weight: 7
+    bigSprite: 179
+    floorSprite: 100
+    handSprite: 0
+    costThrow:
+      energy: 14
+    battleType: 11
+    armor: 30
+    listOrder: 46287
+    recover: false
+    hiddenOnMinimap: true
+    invWidth: 1
+    invHeight: 1
+    attraction: 1
+    listOrder: 46263
   - type: STR_M72_LAW
     categories: [STR_HUMAN_TECH, STR_LAUNCHERS, STR_HEAVY_WEAPONS, STR_EXPLOSIVES, STR_LAND]
     requiresBuy:
@@ -10981,7 +11038,7 @@ items:
     bigSprite: 281
     floorSprite: 345
     handSprite: 2240
-    bulletSprite: 0 #change this 
+    bulletSprite: 0 #change this
     fireSound: 52
     hitSound: 0
     hitAnimation: 0
@@ -10998,7 +11055,7 @@ items:
     invHeight: 3
     attraction: 20
     listOrder: 33841
-  - type: STR_M3_CARL_GUSTAV #can fire flare rounds 
+  - type: STR_M3_CARL_GUSTAV #can fire flare rounds
     categories: [STR_HUMAN_TECH, STR_LAUNCHERS, STR_HEAVY_WEAPONS, STR_EXPLOSIVES, STR_LAND]
     requiresBuy:
       - STR_M3_CARL_GUSTAV_BUY
@@ -11046,9 +11103,8 @@ items:
     floorSprite: 2
     power: 0
     hidePower: true
-    # spawnUnit: STR_M3_CARL_GUSTAV_STAR
-    # spawnUnitFaction: 1
-    spawnItem: STR_HARMLESS_FLARE_TRACE
+    spawnUnit: STR_M3_CARL_GUSTAV_STAR
+    spawnUnitFaction: 1
     damageType: 2
     blastRadius: 0
     clipSize: 1
@@ -11207,7 +11263,7 @@ items:
     tuSnap: 48
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
     kneelBonus: 200
     snapRange: 18
     aimRange: 38
@@ -11362,7 +11418,7 @@ items:
     costBuy: 25000
     costSell: 18000
     weight: 30
-    bigSprite: 343 #new sprite please 
+    bigSprite: 343 #new sprite please
     floorSprite: 340 #check this
     handSprite: 2208 #check this
     bulletSprite: 3
@@ -11448,10 +11504,9 @@ items:
     bigSprite: 345 #get a new sprite soon please
     floorSprite: 329
     power: 50 #make sure this matches the actual item!
-    #hidePower: true
-    # spawnItem: STR_PROXIMITY_TEST
-    spawnItem: STR_BLACKOPS_SMART_LAUNCHER_PROXY_GRENADE
-    # spawnUnitFaction: 1
+    hidePower: true
+    spawnUnit: STR_PROXIMITY_TEST
+    spawnUnitFaction: 1
     damageType: 0
     blastRadius: 0 #4
     clipSize: 6
@@ -11465,30 +11520,6 @@ items:
     invHeight: 1
     armor: 25
     attraction: 16
-    listOrder: 34190 #check this
-  - type: STR_BLACKOPS_SMART_LAUNCHER_PROXY_GRENADE
-    categories: [STR_HUMAN_TECH, STR_EXPLOSIVES, STR_GRENADES, STR_UNDERWATER, STR_SPACE, STR_LAND]
-    requiresBuy:
-      - STR_TROLLIUM
-    size: 0.1
-    weight: 4
-    bigSprite: 345 #get a new sprite soon please
-    floorSprite: 329 #GET A NEW SPRITE 
-    power: 65
-    damageAlter:
-      IgnoreOverKill: false
-      ToTime: 0.15
-    damageType: 3
-    battleType: 5
-    armor: 65
-    fuseType: -3
-    fuseTriggerEvents:
-      proximityExplode: true
-      proximityTrigger: true
-    blastRadius: 4
-    invWidth: 1
-    invHeight: 1
-    attraction: 15
     listOrder: 34190 #check this
   - type: STR_BLACKOPS_SMART_LAUNCHER_IMPACT_HE_CLIP
     nameAsAmmo: (IMPACT HE)
@@ -11823,7 +11854,7 @@ items:
     tuSnap: 50
     accuracyMultiplier:
       firing: *AntiTankFiringAccuracyBonus
-      # strength: *HeavyWeaponStrenghtMultiplier
+      strength: *HeavyWeaponStrenghtMultiplier
 #Scoped Magnum
   - type: STR_SCOPED_MAGNUM
     categories: [STR_HUMAN_TECH, STR_FIREARMS, STR_PISTOLS, STR_SPACE, STR_LAND]
@@ -11877,7 +11908,7 @@ items:
     accuracyCloseQuarters: 70
     accuracySnap: 30
     accuracyAimed: 50
-    tuSnap: 26 
+    tuSnap: 26
     tuAimed: 40
     tuLoad: 20
     aimRange: 23
@@ -12960,7 +12991,7 @@ items:
     costSell: 4000
     costBuy: 7500
     weight: 4
-    bigSprite: 421 #check this 
+    bigSprite: 421 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -12980,7 +13011,7 @@ items:
     # costSell: 7500
     # costBuy: 18000
     weight: 4
-    bigSprite: 421 #check this 
+    bigSprite: 421 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -12997,7 +13028,7 @@ items:
     size: 1
     costSell: 15000
     weight: 8
-    bigSprite: 421 #check this 
+    bigSprite: 421 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -13014,7 +13045,7 @@ items:
     size: 1
     costSell: 25000
     weight: 10
-    bigSprite: 420 #check this 
+    bigSprite: 420 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -13031,7 +13062,7 @@ items:
     size: 1
     costSell: 5000
     weight: 10
-    bigSprite: 420 #check this 
+    bigSprite: 420 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -13048,7 +13079,7 @@ items:
     size: 1
     costSell: 25000
     weight: 10
-    bigSprite: 419 #check this 
+    bigSprite: 419 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -13065,7 +13096,7 @@ items:
     size: 1
     costSell: 25000
     weight: 2
-    bigSprite: 419 #check this 
+    bigSprite: 419 #check this
     floorSprite: 4 #check this
     battleType: 10
     costThrow:
@@ -13202,7 +13233,7 @@ items:
       SmokeThreshold: 50
       RandomHealth: true
       FixRadius: 1 #1
-      ResistType: 1     
+      ResistType: 1
     costMelee:
       time: 14
       energy: 8
@@ -13358,7 +13389,7 @@ items:
     liveAlien: true
     prisonType: 1
     recover: true
-    recoveryPoints: 100                       
+    recoveryPoints: 100
     costSell: 50000
     listOrder: 158100
   - type: STR_BOUND_HANDS

@@ -139,6 +139,79 @@ units:
     energyRecovery: 20
     deathSound: 23
     livingWeapon: true
+  - &STR_FLARE_TEST
+    type: STR_FLARE_TEST
+    race: STR_FLARE
+    stats:
+      tu: 0
+      stamina: 10
+      health: 0
+      bravery: 200
+      reactions: 0
+      firing: 0
+      throwing: 0
+      strength: 0
+      psiStrength: 200
+      psiSkill: 0
+      melee: 0
+      mana: 10
+    armor: STR_FLARE_ARMOR
+    standHeight: 22
+    kneelHeight: 14
+    floatHeight: 2
+    value: 1
+  - type: STR_ILLUMINATOR_FLARE
+    refNode: *STR_FLARE_TEST
+    armor: STR_ILLUMINATOR_CLIP_ARMOR
+  - type: STR_MINI_MORTAR_STAR
+    refNode: *STR_FLARE_TEST
+    armor: STR_MINI_MORTAR_SHELL_FLARE_ARMOR
+  - type: STR_MORTAR_STAR
+    refNode: *STR_FLARE_TEST
+    armor: STR_MORTAR_SHELL_FLARE_ARMOR
+  - type: STR_M3_CARL_GUSTAV_STAR
+    refNode: *STR_FLARE_TEST
+    armor: STR_M3_CARL_GUSTAV_STAR_ROUND_ARMOR
+  - type: STR_MINI_FLARE_TEST
+    race: STR_FLARE
+    stats:
+      tu: 0
+      stamina: 10
+      health: 0
+      bravery: 200
+      reactions: 0
+      firing: 0
+      throwing: 0
+      strength: 0
+      psiStrength: 200
+      psiSkill: 0
+      melee: 0
+      mana: 10
+    armor: STR_MINI_FLARE_ARMOR
+    standHeight: 22
+    kneelHeight: 14
+    floatHeight: 2
+    value: 1
+  - type: STR_PROXIMITY_TEST
+    race: STR_FLARE
+    stats:
+      tu: 0
+      stamina: 10
+      health: 0
+      bravery: 200
+      reactions: 0
+      firing: 0
+      throwing: 0
+      strength: 0
+      psiStrength: 200
+      psiSkill: 0
+      melee: 0
+      mana: 10
+    armor: STR_PROXIMITY_ARMOR
+    standHeight: 22
+    kneelHeight: 14
+    floatHeight: 2
+    value: 1
   - type: STR_ZSRR_UBEK_PROTOTYPE_SUIT
     race: STR_ZSRR
     rank: STR_LIVE_COMMANDER

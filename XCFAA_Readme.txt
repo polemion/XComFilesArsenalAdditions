@@ -1,6 +1,6 @@
-THE X-COM FILES ARSENAL ADDITIONS SUBMOD
-by AlicePaws
-
+ Submod for Solarius Scorch's X-Com Files mod!
+ By 8mono
+ 
 - What does this mod add?
 A lot! Weapons, Enemies, Missions, Items, Armors, Music, Scripted effects
 - Can I use content from this submod in my mod?
@@ -11,7 +11,10 @@ go ahead and do it! I'd even like to know what you did since new or different ta
 - Why did you make this?
 Because I am fucking insane and enjoy the Mod alot, it started initially as a learning exercise but it soon spiralled into...well, this : ) 
 - Is this submod on github?
-Yes! https://github.com/AlicePaws/XComFilesArsenalAdditions
+Yes! https://github.com/8mono/XComFilesArsenalAdditions
+- Can I donate to you?
+Yes, you can support me by donating to my paypal: sofiaesdivertida@hotmail.com
+Not necessary but it helps me a lot!
 
 CHANGELOG:
 0.3 
@@ -925,57 +928,8 @@ Added missing Large Fuel Tank ufopedia entry.
 Added missing Convoy/Warehouse article entries
 Golden Whisper now has male sounds
 Updated version compatibility (Purely visual)
-0.8.1e
-Commented out armors crashing on boot
-0.8.1f
+0.8.1e+f
+Commented out some obsolete armors in scripts causing crashes on boot
 Replaced bad transparency on backgrounds thanks to gchpaco
 0.8.2
-Script based Illuminator ("Non lethal" Flares):
-One of the first additions to XCFAA were non combat flares which served purely as illumination, now that the engine has been updated it is possible to ditch this script tomfoolery and just spawn a goddamned flare!
-Illuminator and Flare/Star clips that used scripting before should be much smoother to use (Mortars, Flare Pistol, Mini Mortars and the Carl Gustav) the only sacrifice that was made was the Mortar and C.G had a little "cinematic flare" to them as they also emitted smoke but its honestly for the best
-Script ruleset has been trimmed down a bit
-BlackOps Smart Launcher's Proximity clips will now also spawn a proximity mine and it will reward commendations appropiately!
-Tracite and Elerium versions of Illuminator clips are now available and work similarly, they cannot be fired out of the regular flare pistol as usual
-The vanilla XCF Flare Pistol Clip (The incendiary one) as well as the ones added in this mod will function the same but will additionally also spawn a flare, this makes them do their job as actual flares but do the old damage they use to do
-New explosive weapons: 
-RGO Impact Grenade - Lower blast radius and slightly worse against armor but explodes on impact
-RGN Grenade - Higher blast radius, normal fuse grenade
-Anti Tank Explosive expansion:
-AT Grenade - Lower blast radius, RPG-like damage with much less throwing range
-AT Landmine - Lower blast radius, AT RPG-like damage, will possibly include a script that makes it ONLY trigger against 2x2 units.
-NOT IMPLEMENTED YET: 
-Thermite Grenade - Incendiary with high Enviromental damage, will chew through most metal
-Tracite and other versions coming soon 
-Hollow Point Ammo rebalance:
-Hollow Point (HP) and Subsonic Ammunition will now deal more raw damage than their AP/Hypersonic ammo however their armor effectiveness is drastically reduced
-BlackOps Scout Rifle has had its TU costs slightly reduced and its snap shot accuracy incrased slightly 
-Fixes n Tweaks: 
-Made Heavy Riot Suit's repairable without needing the EXALT Warehouse mission to do so
-Added NSV Machine Gun to Reinforced Red Dawn Boxes
-Removed Tactical Ops Suit armor (redundant)
-Removed heavy weapons strenght bonus (Huge! back to XCF vanilla!)
-
-Tactical Lightning changelog:
-version: 1.2d
-- Removed floating weird tile
-- Patched to work with X-Com files and X-Com Files additions submod
-version 1.3
-- removed shield slots from 2 to 1
-version 1.4
-- removed the light sources, will now use flare dispensers, light sources actually will make your units so visible its not even funny
-- added Shadowstorm to list of craft that can take you to outer space missions
-- added support for radar upgrades, and restored shield slot
-
-CREDITS:
-I've incorporated the following two submods into XCFAA and patched them accordingly:
-Early Game Weapon Overhaul by Eddie
-https://openxcom.org/forum/index.php/topic,9683.0.html
-Tactical Lightning for OpenXcom by 60mm
-https://openxcom.mod.io/tactical-lightning
-Some sounds from the X-Com X-Files Resound Mod by Ksenni
-https://openxcom.org/forum/index.php/topic,8870.0.html
-I don't own any of these and should the authors wish them to be removed I will comply with their wishes
-
-Content:
-
-Music: 
+Compatibility updates for OXCE v8.7.1 and XCOM Files v4.2 by Polemos

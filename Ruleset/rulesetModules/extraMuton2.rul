@@ -15,7 +15,6 @@ alienMissions:
         objective: true
 alienDeployments:
   - type: STR_MUTON_UFO_WILDERNESS
-    unlockedResearch: STR_MUTON_UFO_RAIDED
     width: 60 #50
     length: 60 #50
     height: 10
@@ -28,7 +27,7 @@ alienDeployments:
     alertDescription: STR_MUTON_UFO_DESCRIPTION
     briefing:
       background: SPECOPS.SCR
-      palette: 2 
+      palette: 2
       desc: STR_MUTON_UFO_BRIEFING
       showTarget: false
     markerName: STR_MUTON_UFO
@@ -449,7 +448,7 @@ alienDeployments:
           -
             - STR_PLASMA_DESTROYER
             - STR_PLASMA_DESTROYER_CLIP
-            - STR_PLASMA_DESTROYER_CLIP       
+            - STR_PLASMA_DESTROYER_CLIP
       - alienRank: 7
         lowQty: 1
         highQty: 1
@@ -482,10 +481,7 @@ alienDeployments:
         dQty: 0
         percentageOutsideUfo: 100
         itemSets: *AnchorEmptyInventory
-    missionBountyItem: STR_ALIEN_ALLOY
-    missionBountyItemCount: 75
   - type: STR_MUTON_UFO_VILLAGE
-    unlockedResearch: STR_MUTON_UFO_RAIDED
     width: 60
     length: 60
     height: 10
@@ -499,7 +495,7 @@ alienDeployments:
     alertDescription: STR_MUTON_UFO_DESCRIPTION
     briefing:
       background: SPECOPS.SCR
-      palette: 2 
+      palette: 2
       desc: STR_MUTON_UFO_BRIEFING
       showTarget: false
     markerName: STR_MUTON_UFO
@@ -516,8 +512,6 @@ alienDeployments:
       - RURAL
       - URBAN
     data: *TroopShipMuton
-    missionBountyItem: STR_ALIEN_ALLOY
-    missionBountyItemCount: 75
 mapScripts:
   - type: MUTON_UFO_VILLAGE
     commands:

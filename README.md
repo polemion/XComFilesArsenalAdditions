@@ -1,11 +1,21 @@
 # XComFilesArsenalAdditions
- Xcom Files Arsenal Additions for Solarius Scorch's Xcom Files
+Xcom Files Arsenal Additions for Solarius Scorch's Xcom Files
 
- Submod for Solarius Scorch's X-Com Files mod!
- By AlicePaws
- 
-DISCLAIMER: These versions are for tests only! Either select the playable releases OR go to: https://mod.io/g/openxcom/m/x-com-files-additions
- 
+
+## Credits
+
+Submod for Solarius Scorch's X-Com Files mod!
+By AlicePaws
+
+Additional credits (more on credits.txt): Eddie and 60mm.
+
+---
+
+Compatibility updates for OXCE v8.7.1 and XCOM Files v4.2 by Polemos.
+
+
+## FAQ
+
 - What does this mod add?
 A lot! Weapons, Enemies, Missions, Items, Armors, Music, Scripted effects
 - Can I use content from this submod in my mod?
@@ -16,4 +26,5 @@ go ahead and do it! I'd even like to know what you did since new or different ta
 - Why did you make this?
 Because I am fucking insane and enjoy the Mod alot, it started initially as a learning exercise but it soon spiralled into...well, this : ) 
 - Is this submod on github?
-Yes! https://github.com/AlicePaws/XComFilesArsenalAdditions
+Yes! https://github.com/AlicePaws/XComFilesArsenalAdditions (original), and https://github.com/polemion/XComFilesArsenalAdditions for the updated one.
+

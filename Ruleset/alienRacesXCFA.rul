@@ -105,6 +105,18 @@ alienRaces:
       - STR_EXALT_LOGISTICS
       - STR_EXALT_REINFORCER
       - STR_EXALT_EXTERMINATOR
+  - id: STR_FLARE
+    members:
+      - STR_FLARE_TEST
+      - STR_MINI_FLARE_TEST
+      - STR_PROXIMITY_TEST
+      - STR_ILLUMINATOR_FLARE
+      # - STR_LWP_STAR
+      # - STR_HWP_STAR
+      - STR_MINI_MORTAR_STAR
+      - STR_MORTAR_STAR
+      - STR_M3_CARL_GUSTAV_STAR
+      # - STR_SMART_LAUNCHER_PROXY
 #Muton
   - id: STR_MUTON
     baseCustomDeploy: STR_ALIEN_BASE_ASSAULT_MUTON
@@ -124,7 +136,7 @@ alienRaces:
       - STR_CELATID_TERRORIST
       - STR_MUTON_HEAVY
       - STR_MUTON_BERSERKER
-    retaliationMissionWeights: &StandardRetalWeights #modify this for the new troop project? 
+    retaliationMissionWeights: &StandardRetalWeights #modify this for the new troop project?
       0:
         STR_ALIEN_DOMINATION: 60
         STR_ALIEN_RETALIATION: 30

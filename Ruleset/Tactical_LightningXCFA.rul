@@ -17,7 +17,7 @@ crafts:
       - [4, 6]
       - [4, 6]
       - [6]
-    weaponStrings: [STR_BEAM, STR_SHADOWSTORM_SLOT, STR_SHADOWSTORM_SLOT, STR_ELECTRONICS] 
+    weaponStrings: [STR_BEAM, STR_SHADOWSTORM_SLOT, STR_SHADOWSTORM_SLOT, STR_ELECTRONICS]
     soldiers: 12 #8 16
     vehicles: 1 #1 2
     pilots: 1
@@ -59,7 +59,7 @@ crafts:
        - [11, 6, 1, 0]
        - [11, 13, 1, 0]
        - [8, 13, 1, 0]
-       
+
 manufacture:
   - name: STR_TACTICAL_LIGHTNING
     category: STR_CRAFT
@@ -91,6 +91,9 @@ extraStrings:
   - type: en-US
     strings:
       STR_TACTICAL_LIGHTNING_UFOPEDIA: "Multi-role stealth craft utilizing alien grav-lift technology for fast tactical deployment in all directions as well as flare dispensers for night operations."
+  - type: ru
+    strings:
+      STR_TACTICAL_LIGHTNING_UFOPEDIA: "Многоцелевой стелс-корабль, использующий инопланетную технологию гравитационного подъёма для быстрого тактического развёртывания во всех направлениях, а также оснащённый установками для запуска сигнальных ракет для ночных операций."
 ufopaedia:
 #Shadowstorm
   - id: STR_TACTICAL_LIGHTNING
